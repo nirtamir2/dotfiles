@@ -233,3 +233,6 @@ brew install --cask handy
 
 # Record and transcribe video conferences https://fathom.video/
 # brew install --cask fathom
+
+# The open-source control plane for coding agents https://t3.codes/ https://github.com/pingdotgg/t3code
+brew install --cask t3-code
