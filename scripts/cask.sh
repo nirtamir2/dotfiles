@@ -75,7 +75,7 @@ brew install --cask android-file-transfer
 brew install --cask jetbrains-toolbox
 brew install --cask android-studio
 brew install --cask http-toolkit
-brew install --cask vivaldi
+# brew install --cask vivaldi
 brew install --cask obsidian
 brew install --cask openinterminal
 brew install --cask bitwarden
@@ -83,7 +83,7 @@ brew install --cask bitwarden
 # choosy needs this rosetta thing for some reasons
 sudo softwareupdate --install-rosetta
 # brew install --cask choosy - # not free anymore
-brew install --cask arc
+# brew install --cask arc
 brew install --cask cursor
 # Convert svg to favicon as seen at https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs
 brew install --cask inkscape
@@ -105,8 +105,8 @@ brew install --cask rewind
 
 # https://dataflare.app/ # DB shell GUI
 
-brew install --cask pieces
 # https://pieces.app/ # Pieces OS - save snippets with AI support and integrations to Browser, Obsidian, VSCode and JetBrains IDE
+brew install --cask pieces
 
 # Less used tools
 # brew install --cask krisp # https://krisp.ai take notes and remove noise from meetings, but rewind does this better so no needed
@@ -197,6 +197,9 @@ brew install --cask codex
 # OpenAI's Codex desktop app for managing coding agents
 brew install --cask codex-app
 
+# AI teammates that work across your apps and tools https://x.ai/bot
+brew install --cask grok-bot
+
 # A free, open source, and extensible speech-to-text application that works completely offline. https://www.handy.computer
 brew install --cask handy
 
@@ -229,4 +232,4 @@ brew install --cask handy
 # brew install --cask supercmdlabs/supercmd/supercmd
 
 # Record and transcribe video conferences https://fathom.video/
-brew install --cask fathom
+# brew install --cask fathom

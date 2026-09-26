@@ -206,6 +206,10 @@ brew install steipete/tap/birdclaw
 brew install --cask xdevplatform/tap/xurl
 brew install steipete/tap/bird
 
+# Clean my Mac https://github.com/tw93/mole
+brew install mole
+
+
 
 # App Store Connect API https://github.com/rorkai/App-Store-Connect-CLI
 brew install asc
