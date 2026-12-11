@@ -71,7 +71,6 @@ brew install --cask keycastr
 brew install --cask notion-calendar
 brew install --cask vlc
 brew install --cask zappy
-brew install --cask android-file-transfer
 brew install --cask localsend
 brew install --cask jetbrains-toolbox
 brew install --cask android-studio
